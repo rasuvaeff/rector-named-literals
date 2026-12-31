@@ -118,7 +118,7 @@ final class AddNameToLiteralArgumentRectorTest
     {
         $command = sprintf(
             '%s process %s --config %s --no-progress-bar --no-diffs --clear-cache 2>&1',
-            escapeshellarg(dirname(__DIR__) . '/vendor/bin/rector'),
+            escapeshellarg(__DIR__ . '/../vendor/bin/rector'),
             escapeshellarg($paths),
             escapeshellarg($config),
         );
